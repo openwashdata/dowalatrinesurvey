@@ -23,9 +23,14 @@ data_in <- readr::read_csv("data-raw/Dowa Household Latrine survey.csv")
 #   clean_names()
 
 # Tidy data --------------------------------------------------------------------
-# Remove rows where the 'latitude' column contains NULL (NA) values
+# Personal details -------------------------------------------------------------
+# The raw file in this repository is the reduced one: it has no latitude and
+# longitude columns, and one clause that stated the religion of a respondent
+# was removed from latrine_usage_process. The file with the coordinates is not
+# part of the repository. The two columns are dropped here as well, so that
+# the published data never carry coordinates, whatever raw file is read.
 data_in <- data_in %>%
-  filter(!is.na(latitude))
+  select(-any_of(c("latitude", "longitude")))
 
 
 # Function to check for non-UTF-8 characters in character columns

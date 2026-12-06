@@ -1,8 +1,6 @@
 directory,file_name,variable_name,variable_type,description
 data/,dowalatrinesurvey.rda,submitted_on,character,The date and time when the survey form was submitted.
 data/,dowalatrinesurvey.rda,community_type,character,"The classification of the community (e.g., rural, urban, periurban)."
-data/,dowalatrinesurvey.rda,latitude,numeric,The latitude coordinate of the sanitation facility location.
-data/,dowalatrinesurvey.rda,longitude,numeric,The longitude coordinate of the sanitation facility location.
 data/,dowalatrinesurvey.rda,traditional_authority,character,The name of the traditional authority governing the survey area.
 data/,dowalatrinesurvey.rda,district,character,The district in which the survey was conducted.
 data/,dowalatrinesurvey.rda,familiar_sanitation_types,character,"Types of latrines, toilets, or sanitation systems the respondent is familiar with."
