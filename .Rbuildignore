@@ -9,3 +9,7 @@
 ^\.github$
 ^_brand\.yml$
 ^logos$
+^\.Rhistory$
+^NEWS\.md$
+^CITATION\.cff$
+^\.zenodo\.json$
